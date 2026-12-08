@@ -1,5 +1,5 @@
-// Offline support for the REMI demo. Bump V when you want every device to refresh its cache.
-const V = 'remi-v1';
+// Offline support for the Memo demo. Bump V when you want every device to refresh its cache.
+const V = 'memo-v5';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

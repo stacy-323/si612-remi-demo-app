@@ -1,7 +1,7 @@
 {
-  "name": "REMI setup demo",
-  "short_name": "REMI",
-  "description": "Interactive setup prototype for the REMI device",
+  "name": "Memo setup demo",
+  "short_name": "Memo",
+  "description": "Interactive setup prototype for the Memo device",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

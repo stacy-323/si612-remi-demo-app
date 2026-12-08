@@ -1,6 +1,6 @@
-# REMI setup demo
+# Memo setup demo
 
-A single-page interactive prototype of the REMI companion app setup flow. No build step, no dependencies.
+A single-page interactive prototype of the Memo companion app setup flow. No build step, no dependencies.
 
 Files: `index.html` (the app), `manifest.webmanifest` + `icons/` (install-as-app), `sw.js` (offline support).
 
@@ -25,7 +25,7 @@ Files: `index.html` (the app), `manifest.webmanifest` + `icons/` (install-as-app
 - Open it from the home screen to check it works in airplane mode. The first online visit saves the app and the Inter font; after that it works offline.
 
 ## Updating it
-Edit `index.html`, commit. To force phones to drop their saved copy, change `remi-v1` to `remi-v2` in `sw.js`.
+Edit `index.html`, commit. To force phones to drop their saved copy, change `memo-v5` to `memo-v2` in `sw.js`.
 
 ## Presenting tips
 - Test the gestures on the real phone: hold the page dots, and hold-then-swipe-left on an item.
